@@ -1,11 +1,3 @@
-Welcome to the telemetR wiki!
+Welcome to the telemetR wiki! All your telemetR app info will be here (someday).
 
-## Version Notes
-
-A running list of versions and changes
-
-### 0.8.4
-
-* unified color palette for the application
-* colors cycle for each individual on Filter Data page
-* added sex to the Collared Animals table on the first page
+If you have a question or run into an error [submit an Issues](https://github.com/ndow-wisr/telemetR/issues).
