@@ -1,5 +1,3 @@
-## Version Notes
-
 A running list of versions and changes
 
 ### 0.8.4
