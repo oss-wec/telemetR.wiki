@@ -1,18 +1,26 @@
 General instructions for the use of the application. If you want a more general introduction to R use the [Quick R website](http://www.statmethods.net). For additional analysis or visualization in R contact Mitch Gritts.
 
-## Collared Animal Tab
+It takes a while to load the data, please be patient.
 
-The application opens with a table of animals collared with GPS collars. The table can be filtered using the *Species* and *Management Area* drop down lists. The *Management Area* drop down only filters the table for Mule Deer.
+## Preview Tab
+
+The application opens to input fields, a map, and table of collared animals. The map and table display the data selected in the filter section. The map defaults to CBHS. Currently, only MULD can be filtered by Management Area. The data can be filtered by NDOWID click the field and select the ID from the list (or type the number then press enter). If you want to filter by date range I recommend entering the beginning and end date first, then check the Use Date Range button.
+
+The map is interactive. Click on the points to get a popup with the NDOW ID of that animal. Each color is a different animal. The paths on this page only show one point per day.
 
 Any field in the table can be searched using the search bar on the right. The table can be sorted by clicking the arrows next to each column name.
 
+After You've selected the data you want to see in more detail click on the Spatial tab at the top.
+
 ## Spatial Tab
 
-Use this tap to visualize all the GPS points of the selected animals and estimate utilization distributions.
+In order to use any of the other features you must click the Update Map button on this page (this is temporary). When the button is clicked the movement parameters are calculated, and every GPS point of the selected animals are displayed. This may take some time depending on how many animals you have selected. 
+
+To estimate a homerange select the method and enter the contour levels to estimate (multiple values should be separated by a comma: 25, 50, 75). Then click update map. 
 
 ## Movement Tab
 
-This tab can be used to plot several parameters related to animal movement. There are 4 figures for visualizing GPS data. These include a cumulative distance (sig.dist), net squared displacement (R2n), distance, and a histogram of distances. Refer to [Bunnefeld et al. 2010](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2656.2010.01776.x/full) for more information on NSD calculations and utility.
+This tab can be used to plot several parameters related to animal movement. Once you've selected the figure you want to display click create graph. At the bottom is an interactive graph of the Net Squared Displacement. This is useful for pinpointing migration start and end dates. Refer to [Bunnefeld et al. 2010](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2656.2010.01776.x/full) for more information on NSD calculations and utility.
 
 ## Data Tab
 
