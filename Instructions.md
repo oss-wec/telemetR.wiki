@@ -10,13 +10,11 @@ The map is interactive. Click on the points to get a popup with the NDOW ID of t
 
 Any field in the table can be searched using the search bar on the right. The table can be sorted by clicking the arrows next to each column name.
 
-After You've selected the data you want to see in more detail click on the Spatial tab at the top.
+After You've selected the data you want to see in more detail click the Use Data button, this will take you to the Spatial tab. (When the button is clicked the movement parameters are calculated, and every GPS point of the selected animals are displayed. This may take some time depending on how many animals you have selected.)
 
 ## Spatial Tab
 
-In order to use any of the other features you must click the Update Map button on this page (this is temporary). When the button is clicked the movement parameters are calculated, and every GPS point of the selected animals are displayed. This may take some time depending on how many animals you have selected. 
-
-To estimate a homerange select the method and enter the contour levels to estimate (multiple values should be separated by a comma: 25, 50, 75). Then click update map. 
+To estimate a home range select the method and enter the contour levels to estimate (multiple values should be separated by a comma: 25, 50, 75). Then click update map. 
 
 ## Movement Tab
 
