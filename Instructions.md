@@ -24,6 +24,8 @@ Once `Server.R` is open in R Studio there is a small green play button in the up
 
 After the button is clicked the telemetR will start running. It'll take some time to load all the data. Once the data is loaded the app defaults to a species and management area. The map will display a simplified view of the animals trajectory.
 
+![](https://www.dropbox.com/s/m4vzcdiihyv7pc0/filter-data.gif?dl=0)
+
 ## Preview Tab
 
 The application opens to input fields, a map, and table of collared animals. The map and table display the data selected in the filter section. The map defaults to CBHS. In order to limit the amount of data rendered on the map only animals from one management area at a time are visible. *Select the species and management area of your choice*.
