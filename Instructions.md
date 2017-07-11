@@ -2,6 +2,12 @@ General instructions for the use of the application. If you want a more general 
 
 It takes a while to load the data, please be patient.
 
+## Setup
+
+Install the latest versions of [R](https://cran.r-project.org/) and R Studio.
+
+Install the following packages in R. (Copy and paste the command below)
+
 ## Preview Tab
 
 The application opens to input fields, a map, and table of collared animals. The map and table display the data selected in the filter section. The map defaults to CBHS. Currently, only MULD can be filtered by Management Area. The data can be filtered by NDOWID click the field and select the ID from the list (or type the number then press enter). If you want to filter by date range I recommend entering the beginning and end date first, then check the Use Date Range button.
