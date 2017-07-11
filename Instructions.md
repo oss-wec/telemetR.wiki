@@ -4,23 +4,43 @@ It takes a while to load the data, please be patient.
 
 ## Setup
 
-Install the latest versions of [R](https://cran.r-project.org/) and R Studio.
+Install the latest versions of [R](https://cran.r-project.org/) and [R Studio](https://www.rstudio.com/products/rstudio/download/).
 
 Install the following packages in R. (Copy and paste the command below)
 
+``` r
+install.packages(c("highcharter", "magrittr", "shinyjs", "maptools", "adehabitatHR", 
+"adehabitatLT", "CircStats", "boot", "MASS", "adehabitatMA", 
+"ade4", "deldir", "sp", "ggplot2", "lubridate", "geojsonio", 
+"gridExtra", "data.table", "leaflet", "readr", "dplyr", "shiny", 
+"DT"))
+```
+
+Download this repo and save to your desired location. Double click the `Server.R` file to open in R Studio.
+
+## Starting telemetR
+
+Once `Server.R` is open in R Studio there is a small green play button in the upper right hand corner of the first panel. The button says "Run App". Click this button. The app will open in the viewer window. If you want to open the app in a web browser (required for some functionality) click the small triangle to the right of the "Run App" and select "Run External". This will permanently set a browser as the default for opening the app.
+
+After the button is clicked the telemetR will start running. It'll take some time to load all the data. Once the data is loaded the app defaults to a species and management area. The map will display a simplified view of the animals trajectory.
+
 ## Preview Tab
 
-The application opens to input fields, a map, and table of collared animals. The map and table display the data selected in the filter section. The map defaults to CBHS. Currently, only MULD can be filtered by Management Area. The data can be filtered by NDOWID click the field and select the ID from the list (or type the number then press enter). If you want to filter by date range I recommend entering the beginning and end date first, then check the Use Date Range button.
+The application opens to input fields, a map, and table of collared animals. The map and table display the data selected in the filter section. The map defaults to CBHS. In order to limit the amount of data rendered on the map only animals from one management area at a time are visible. *Select the species and management area of your choice*.
+
+The data can be further filtered by NDOWID. Click the field and select the ID from the list (or type the number then press enter). If you want to filter by date range entering the beginning and end date first, then check the Use Date Range button.
 
 The map is interactive. Click on the points to get a popup with the NDOW ID of that animal. Each color is a different animal. The paths on this page only show one point per day.
 
 Any field in the table can be searched using the search bar on the right. The table can be sorted by clicking the arrows next to each column name.
 
-After You've selected the data you want to see in more detail click the Use Data button, this will take you to the Spatial tab. (When the button is clicked the movement parameters are calculated, and every GPS point of the selected animals are displayed. This may take some time depending on how many animals you have selected.)
+After You've selected the data you want to see in more detail click the Use Data button, this will take you to the Spatial tab. (When the button is clicked the movement parameters are calculated. This may take some time depending on how many animals you have selected). Limit your selection to 5-8 animals. Any more will be very slow. 
 
 ## Spatial Tab
 
-To estimate a home range select the method and enter the contour levels to estimate (multiple values should be separated by a comma: 25, 50, 75). Then click update map. 
+After clicking the "Use Data" button, this tab will open. In order to see any data push the "Update Map" button. This will render a map with all the points for each selected animal. Each point can be clicked to display a popup of each points data. If there are any obvious erroneous points, please note the LocID and report submit a new issue explaining why that point is incorrect.
+
+To estimate a home range select the method and enter the contour levels to estimate (multiple values should be separated by a comma: 25, 50, 75). Then click update map. MCP default to the 95% contour, this cannot be changed now.
 
 ## Movement Tab
 
