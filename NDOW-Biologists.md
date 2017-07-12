@@ -1,0 +1,1 @@
+The data and resources for this application live on the Game Share drive. Download the zip file and extract. Save these files to a location of your choice. Follow the instructions.
