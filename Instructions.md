@@ -2,6 +2,8 @@ General instructions for the use of the application. If you want a more general 
 
 It takes a while to load the data, please be patient.
 
+[Video demo of telemetR](https://youtu.be/uNKUe6SvPMw)
+
 ## Setup
 
 Install the latest versions of [R](https://cran.r-project.org/) and [R Studio](https://www.rstudio.com/products/rstudio/download/).
