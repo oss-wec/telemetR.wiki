@@ -36,7 +36,7 @@ Any field in the table can be searched using the search bar on the right. The ta
 
 After You've selected the data you want to see in more detail click the Use Data button, this will take you to the Spatial tab. (When the button is clicked the movement parameters are calculated. This may take some time depending on how many animals you have selected). Limit your selection to 5-8 animals. Any more will be very slow. 
 
-![Screencapture GIF](http://dl-web.dropbox.com/u/29440342/screenshots/OBDHSF-KJDFKJS-screencapture.gif)
+![Screencapture GIF](https://www.dropbox.com/s/7ojntw2vwmday61/filter-data.gif)
 
 ## Spatial Tab
 
