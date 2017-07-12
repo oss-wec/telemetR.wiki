@@ -24,7 +24,7 @@ Once `Server.R` is open in R Studio there is a small green play button in the up
 
 After the button is clicked the telemetR will start running. It'll take some time to load all the data. Once the data is loaded the app defaults to a species and management area. The map will display a simplified view of the animals trajectory.
 
-![Imgur](http://i.imgur.com/43W2vha.gifv)
+<blockquote class="imgur-embed-pub" lang="en" data-id="43W2vha"><a href="//imgur.com/43W2vha">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## Preview Tab
 
