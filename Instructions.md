@@ -36,6 +36,8 @@ Any field in the table can be searched using the search bar on the right. The ta
 
 After You've selected the data you want to see in more detail click the Use Data button, this will take you to the Spatial tab. (When the button is clicked the movement parameters are calculated. This may take some time depending on how many animals you have selected). Limit your selection to 5-8 animals. Any more will be very slow. 
 
+![](https://dl.dropboxusercontent.com/s/m4vzcdiihyv7pc0/filter-data.gif)
+
 ## Spatial Tab
 
 After clicking the "Use Data" button, this tab will open. In order to see any data push the "Update Map" button. This will render a map with all the points for each selected animal. Each point can be clicked to display a popup of each points data. If there are any obvious erroneous points, please note the LocID and report submit a new issue explaining why that point is incorrect.
