@@ -1,4 +1,8 @@
-The data for telemetR is currently pulling from two .csv files. We are in the process of migrating this data to a database. To run the demo there are no requirements other than the two .csv files.
+## About the Data
+
+The data source is hard-coded into the application. Future development may allow for selection of your data sources. To overcome this limitation, fork and clone this repo to your hard drive and modify as needed.
+
+The sources of raw data are the GPS collar manufacturers for each collar. This data is organized and maintained in a relational database by NDOW. New collar data is migrated to the database once a month. Therefore, the data in this application isn't the most up to date. At the greatest, the data is delayed by 30 days. The data is stored on NDOW's network, therefore users must be networked to and have permission for the Game folder on the GIS Share drive. This is due to the sensitive nature of location data. This is a temporary solution, we are looking for alternatives that will make the data more accessible to all staff that may use this data.
 
 ## Using Your Data
 
