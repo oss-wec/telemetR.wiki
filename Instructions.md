@@ -8,6 +8,8 @@ It takes a while to load the data, please be patient.
 
 Install the latest versions of [R](https://cran.r-project.org/) and [R Studio](https://www.rstudio.com/products/rstudio/download/).
 
+Download the code and data for [this application here](https://github.com/oss-wec/telemetR/releases/tag/v1.0). Extract the contents of the zip file.
+
 Install the following packages in R. (Copy and paste the command below into the R console to install.)
 
 ``` r
