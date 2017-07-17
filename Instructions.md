@@ -8,7 +8,7 @@ It takes a while to load the data, please be patient.
 
 Install the latest versions of [R](https://cran.r-project.org/) and [R Studio](https://www.rstudio.com/products/rstudio/download/).
 
-Install the following packages in R. (Copy and paste the command below)
+Install the following packages in R. (Copy and paste the command below into the R console to install.)
 
 ``` r
 install.packages(c("highcharter", "magrittr", "shinyjs", "maptools", "adehabitatHR", 
